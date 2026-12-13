@@ -1,1 +1,10 @@
-[]
+{
+  "totalpengguna": 1,
+  "users": {
+    "6285119278947": {
+      "nama": "Ardhita",
+      "number": "62851xxx278947",
+      "connected": "13/12/2026, 23.58.08 WIB"
+    }
+  }
+}
