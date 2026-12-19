@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 22,
+  "totalpengguna": 23,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -110,6 +110,11 @@
       "nama": "Stok Advn",
       "number": "62884xxx834069",
       "connected": "19/12/2026, 19.50.46 WIB"
+    },
+    "6287764813679": {
+      "nama": "naer timpa teks",
+      "number": "62877xxx813679",
+      "connected": "19/12/2026, 23.39.51 WIB"
     }
   }
 }
