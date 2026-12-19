@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 20,
+  "totalpengguna": 21,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -100,6 +100,11 @@
       "nama": "nazz",
       "number": "62878xxx224238",
       "connected": "19/12/2026, 18.07.36 WIB"
+    },
+    "6281288538693": {
+      "nama": "memew",
+      "number": "62812xxx538693",
+      "connected": "19/12/2026, 18.44.17 WIB"
     }
   }
 }
