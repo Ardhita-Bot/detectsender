@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 32,
+  "totalpengguna": 33,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -160,6 +160,11 @@
       "nama": "Yorie Botz",
       "number": "62831xxx266146",
       "connected": "22/12/2026, 20.38.29 WIB"
+    },
+    "6285640071025": {
+      "nama": "cy",
+      "number": "62856xxx071025",
+      "connected": "22/12/2026, 21.15.31 WIB"
     }
   }
 }
