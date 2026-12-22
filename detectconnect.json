@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 34,
+  "totalpengguna": 35,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -170,6 +170,11 @@
       "nama": "dapzyuy",
       "number": "62831xxx468459",
       "connected": "22/12/2026, 22.31.42 WIB"
+    },
+    "6282315384338": {
+      "nama": "Xflow",
+      "number": "62823xxx384338",
+      "connected": "22/12/2026, 22.45.22 WIB"
     }
   }
 }
