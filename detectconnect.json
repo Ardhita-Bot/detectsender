@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 49,
+  "totalpengguna": 50,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -245,6 +245,11 @@
       "nama": "𝗫𝘂𝗠𝗼𝗼𝗻𝘇𝘆𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝟒𝟎𝟒 ┼",
       "number": "62823xxx961079",
       "connected": "25/12/2026, 01.00.22 WIB"
+    },
+    "6283178589460": {
+      "nama": "I R I S | ASISTEN VIRTUAL",
+      "number": "62831xxx589460",
+      "connected": "25/12/2026, 10.23.27 WIB"
     }
   }
 }
