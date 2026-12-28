@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 59,
+  "totalpengguna": 60,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -295,6 +295,11 @@
       "nama": "dkdo",
       "number": "62883xxx106832",
       "connected": "27/12/2026, 16.15.19 WIB"
+    },
+    "6285185906113": {
+      "nama": "Lanz Is Here",
+      "number": "62851xxx906113",
+      "connected": "28/12/2026, 11.41.29 WIB"
     }
   }
 }
