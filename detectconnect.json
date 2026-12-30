@@ -1,11 +1,10 @@
-[
-  {
-    "number": "6285113631778",
-    "user": "ardhita",
-    "device": "smba",
-    "session": "Session Active",
-    "status": "CONNECTED",
-    "waktu": "30/12/2026, 23.45.00 WIB",
-    "updatedAt": "2026-12-30T22:45:00.916Z"
+{
+  "totalpengguna": 1,
+  "users": {
+    "6283199785224": {
+      "nama": "Chihiro",
+      "number": "62831xxx785224",
+      "connected": "31/12/2026, 06.01.19 WIB"
+    }
   }
-]
+}
