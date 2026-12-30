@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 67,
+  "totalpengguna": 68,
   "users": {
     "6285119278947": {
       "nama": "Ardhita",
@@ -335,6 +335,11 @@
       "nama": "RasaForeverBot",
       "number": "62883xxx750269",
       "connected": "30/12/2026, 00.01.56 WIB"
+    },
+    "6285199717405": {
+      "nama": "Rezx12a",
+      "number": "62851xxx717405",
+      "connected": "30/12/2026, 18.04.56 WIB"
     }
   }
 }
