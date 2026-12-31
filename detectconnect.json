@@ -1,11 +1,10 @@
-[
-  {
-    "number": "6285113631778",
-    "user": "ardhita",
-    "device": "smba",
-    "session": "Session Active",
-    "status": "CONNECTED",
-    "waktu": "31/12/2026, 01.46.20 WIB",
-    "updatedAt": "2026-12-31T00:46:20.065Z"
+{
+  "totalpengguna": 1,
+  "users": {
+    "6283176918901": {
+      "nama": "Cicilan store ff 2",
+      "number": "62831xxx918901",
+      "connected": "31/12/2026, 07.57.09 WIB"
+    }
   }
-]
+}
