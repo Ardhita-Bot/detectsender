@@ -1,10 +1,15 @@
 {
-  "totalpengguna": 1,
+  "totalpengguna": 2,
   "users": {
     "6285196532257": {
       "nama": "Yorie Botz",
       "number": "62851xxx532257",
       "connected": "31/12/2026, 15.59.14 WIB"
+    },
+    "6283119177269": {
+      "nama": "AZURE BY RAY JANGAN SPAM NO BOT",
+      "number": "62831xxx177269",
+      "connected": "31/12/2026, 21.22.38 WIB"
     }
   }
 }
