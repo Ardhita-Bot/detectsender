@@ -1,20 +1,10 @@
-[
-  {
-    "number": "62895633820563",
-    "user": "ardhita",
-    "device": "android",
-    "session": "New Login",
-    "status": "CONNECTED",
-    "waktu": "31/12/2026, 07.32.30 WIB",
-    "updatedAt": "2026-12-31T06:32:30.073Z"
-  },
-  {
-    "number": "6285113631778",
-    "user": "ardhita",
-    "device": "smba",
-    "session": "Session Active",
-    "status": "CONNECTED",
-    "waktu": "31/12/2026, 07.26.54 WIB",
-    "updatedAt": "2026-12-31T06:26:54.997Z"
+{
+  "totalpengguna": 1,
+  "users": {
+    "6285196532257": {
+      "nama": "Yorie Botz",
+      "number": "62851xxx532257",
+      "connected": "31/12/2026, 15.59.14 WIB"
+    }
   }
-]
+}
