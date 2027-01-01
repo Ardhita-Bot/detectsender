@@ -1,11 +1,10 @@
-[
-  {
-    "number": "62895633820563",
-    "user": "ardhita",
-    "device": "android",
-    "session": "New Login",
-    "status": "CONNECTED",
-    "waktu": "01/01/2027, 13.01.32 WIB",
-    "updatedAt": "2027-01-01T12:01:32.376Z"
+{
+  "totalpengguna": 1,
+  "users": {
+    "6283119177269": {
+      "nama": "azure",
+      "number": "62831xxx177269",
+      "connected": "1/1/2027, 20.17.33 WIB"
+    }
   }
-]
+}
