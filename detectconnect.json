@@ -1,30 +1,11 @@
-{
-  "totalpengguna": 5,
-  "users": {
-    "6285196532257": {
-      "nama": "Yorie Botz",
-      "number": "62851xxx532257",
-      "connected": "31/12/2026, 15.59.14 WIB"
-    },
-    "6283119177269": {
-      "nama": "AZURE BY RAY JANGAN SPAM NO BOT",
-      "number": "62831xxx177269",
-      "connected": "31/12/2026, 21.22.38 WIB"
-    },
-    "62895321165815": {
-      "nama": "reii",
-      "number": "62895xxx165815",
-      "connected": "1/1/2027, 01.37.38 WIB"
-    },
-    "6285764741138": {
-      "nama": "Bagas Prasetyo",
-      "number": "62857xxx741138",
-      "connected": "1/1/2027, 18.17.37 WIB"
-    },
-    "62885582870": {
-      "nama": "mi ayam",
-      "number": "62885xxx582870",
-      "connected": "1/1/2027, 18.45.20 WIB"
-    }
+[
+  {
+    "number": "62895633820563",
+    "user": "ardhita",
+    "device": "android",
+    "session": "New Login",
+    "status": "CONNECTED",
+    "waktu": "01/01/2027, 13.01.32 WIB",
+    "updatedAt": "2027-01-01T12:01:32.376Z"
   }
-}
+]
