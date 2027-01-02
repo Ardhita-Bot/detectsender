@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 2,
+  "totalpengguna": 3,
   "users": {
     "6283119177269": {
       "nama": "azure",
@@ -10,6 +10,11 @@
       "nama": "mi ayam",
       "number": "62885xxx582870",
       "connected": "1/1/2027, 21.12.42 WIB"
+    },
+    "6285142262416": {
+      "nama": "iik",
+      "number": "62851xxx262416",
+      "connected": "2/1/2027, 07.34.11 WIB"
     }
   }
 }
