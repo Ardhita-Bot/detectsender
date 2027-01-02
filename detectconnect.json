@@ -1,25 +1,11 @@
-{
-  "totalpengguna": 4,
-  "users": {
-    "6283119177269": {
-      "nama": "azure",
-      "number": "62831xxx177269",
-      "connected": "1/1/2027, 20.17.33 WIB"
-    },
-    "62885582870": {
-      "nama": "mi ayam",
-      "number": "62885xxx582870",
-      "connected": "1/1/2027, 21.12.42 WIB"
-    },
-    "6285142262416": {
-      "nama": "iik",
-      "number": "62851xxx262416",
-      "connected": "2/1/2027, 07.34.11 WIB"
-    },
-    "249126317133": {
-      "nama": "mama muda",
-      "number": "24912xxx317133",
-      "connected": "2/1/2027, 12.24.56 WIB"
-    }
+[
+  {
+    "number": "249115213394",
+    "user": "alvaro",
+    "device": "smba",
+    "session": "New Login",
+    "status": "CONNECTED",
+    "waktu": "02/01/2027, 12.26.46 WIB",
+    "updatedAt": "2027-01-02T11:26:46.383Z"
   }
-}
+]
