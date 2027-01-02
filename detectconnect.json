@@ -1,20 +1,10 @@
-[
-  {
-    "number": "6285113631778",
-    "user": "ardhita",
-    "device": "smba",
-    "session": "New Login",
-    "status": "CONNECTED",
-    "waktu": "02/01/2027, 12.41.50 WIB",
-    "updatedAt": "2027-01-02T11:41:50.510Z"
-  },
-  {
-    "number": "249115213394",
-    "user": "alvaro",
-    "device": "smba",
-    "session": "New Login",
-    "status": "CONNECTED",
-    "waktu": "02/01/2027, 12.26.46 WIB",
-    "updatedAt": "2027-01-02T11:26:46.383Z"
+{
+  "totalpengguna": 1,
+  "users": {
+    "6283119177269": {
+      "nama": "azure",
+      "number": "62831xxx177269",
+      "connected": "2/1/2027, 21.31.05 WIB"
+    }
   }
-]
+}
